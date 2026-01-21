@@ -5,27 +5,52 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Frontendlink</title>
     <link rel="stylesheet" href="../assets/style.css">
-    <script async src="../src/script.js" defer></script>
+    <script src="../src/script.js" defer></script>
 </head>
 <body>
-    <div class ="container">
-        <button id="text-toggle">Text</button>
-        <button id="json-toggle">JSON</button>
-        <button id="295-toggle">295</button>
-    <br>
-    <div class="controls">
-        <input type="number" id="userId" placeholder="Enter ModulId (e.g., 106)" />
-        <input type="text" id="modulName" placeholder="Bezeichnung (z.B. Datenbanken)">
-        
-        <button id="btnGet">GET (Read)</button>
-        <button id="btnPost">POST (Create)</button>
-        <button id="btnPut">PUT (Update)</button>
-        <button id="btnDelete">DELETE (Remove)</button>
-    </div>
+    <div class="container">
+        <header>
+            <h1>Frontendlink</h1>
+        </header>
+        <main>
+            <div class="toggles">
+                <button id="text-toggle">Text</button>
+                <button id="json-toggle">JSON</button>
+                <button id="295-toggle">295</button>
+            </div>
+            <div class="controls">
+                <input type="number" id="userId" placeholder="Enter ModulId" />
+                <input type="text" id="modulName" placeholder="Bezeichnung (z.B. Datenbanken)">
+                
+                <button id="btnGet">GET (Read)</button>
+                <button id="btnPost">POST (Create)</button>
+                <button id="btnPut">PUT (Update)</button>
+                <button id="btnDelete">DELETE (Remove)</button>
+                <button id="btnReset">Reset</button>
+                <button id="btnLogin">Login</button>
+                <button id="btnGetAll">Get All</button>
+            </div>
 
-    <div id="output" class="output-box">Results will appear here...</div>
+            <div class="json-input">
+                <textarea id="jsonData" rows="10" placeholder="Enter JSON data here..."></textarea>
+            </div>
 
-        
+            <div id="output" class="output-box">Results will appear here...</div>
+
+            <table id="moduleTable">
+                <thead>
+                    <tr>
+                        <th>Key</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </main>
+        <footer>
+            <p>&copy; 2024 Frontendlink</p>
+        </footer>
     </div>
 </body>
 </html>
